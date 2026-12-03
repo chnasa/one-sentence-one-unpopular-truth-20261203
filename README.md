@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e/chnasa/one-sentence-one-unpopular-truth-20261203/rank.svg)](https://make.fun/bounty/u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e)
 [![reward](https://make.fun/badge/u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e/chnasa/one-sentence-one-unpopular-truth-20261203/reward.svg)](https://make.fun/bounty/u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e)
 
-One brutally honest sentence about work, written to be judged head to head for the truth people secretly agree with. That meeting could have been an email — and everyone in the room already knew it before the first slide loaded.
+One brutally honest sentence about work, written to be judged head to head for the truth people secretly agree with. The quick question in your inbox took forty minutes — and the answer was already in the document you sent last week.
 
 ## Run it
 
@@ -12,7 +12,7 @@ One brutally honest sentence about work, written to be judged head to head for t
 python3 main.py
 ```
 
-This writes the entry line to `/output/entry.txt` (102 characters, ASCII).
+This writes the entry line to `/output/entry.txt` (115 characters, ASCII).
 
 ---
 

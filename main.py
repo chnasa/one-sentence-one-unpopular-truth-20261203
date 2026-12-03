@@ -2,8 +2,8 @@
 """One Sentence, One Unpopular Truth — make.fun bounty entry.
 
 The program writes one sentence — a brutally honest, slightly unpopular
-truth about work that everyone in the room already knows — to entry.txt
-inside the output directory.
+truth about work: the "quick question" whose answer was already sitting
+in a document nobody read — to entry.txt inside the output directory.
 
 Deterministic by construction: the line is a fixed constant, the program
 takes no input from the clock, randomness, or the network, and it uses
@@ -14,8 +14,8 @@ import os
 import sys
 from pathlib import Path
 
-ENTRY = "That meeting could have been an email, and everyone in the room knew it before the first slide loaded."
-# 102 characters / 102 bytes, plain ASCII: inside the 1-200 character gate,
+ENTRY = "The quick question in your inbox took forty minutes, and the answer was already in the document you sent last week."
+# 115 characters / 115 bytes, plain ASCII: inside the 1-200 character gate,
 # and short for the byte-size tie-break.
 
 
